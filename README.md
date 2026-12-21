@@ -34,8 +34,10 @@
 *(Add your exported Tableau PNG files inside a `visuals/` folder and match the filenames below)*
 - ![Average Sleep Duration April vs May 2016](./sleeptracking(may_and_april).png
 )
+-![Average Calories Burned by time category in may and april](./caloriesburntINtimecategory.png)
 - ![Average Calories Burned by Steps Taken in may](./caloriesburntbysteps(may).png)
 - ![Average Calories Burned by Steps Taken in april](./caloriesburntbysteps(april).png)
+- ![Sedentary Time vs Sleep Duration](./sedentaryminutes_vs_totalminutesasleep(april).png)
 - ![Sedentary Time vs Sleep Duration](./sedentaryminutes_vs_totalminutesasleep(may).png)
 -![Heart Rate Change in 5-Minute Windows](./Heart%20Rate%20Change.png)
 
