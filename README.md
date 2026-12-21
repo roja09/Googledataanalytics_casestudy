@@ -9,8 +9,8 @@
   3. Identify users with low physical activity so notifications can encourage them to track and improve their progress.[cite: 5]
 - **Dataset:** FitBit Fitness Tracker Data (Kaggle) — covering April and May 2016 across sleep duration, step counts, distance walked, heart rate, and MET/calorie metrics.[cite: 6, 9]
 - **Tools:** Google Sheets / Excel (Data Cleaning) · Google BigQuery SQL (Analysis) · Tableau (Visualizations)[cite: 8]
-- **Presentation:** (./Case study.pdf)
-- **SQL Queries:** [View Analysis Queries](./Queries for Case Study.docx)
+- **Presentation:** [View Case Study (PDF)](./Case%20study.pdf)
+- **SQL Queries:** [View Analysis Queries](./Queries%20for%20Case%20Study.docx)
 
 ---
 
